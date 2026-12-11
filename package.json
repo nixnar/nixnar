@@ -1,0 +1,11 @@
+{
+  "name": "nixnar-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "snake": "node scripts/snake-all-years.mjs"
+  },
+  "dependencies": {
+    "generate-snake-animation": "3.5.0"
+  }
+}
